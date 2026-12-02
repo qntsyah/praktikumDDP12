@@ -7,7 +7,7 @@ st.caption("Aplikasi untuk memantau penjualan")
 
 # Membaca dataset dan hitung omzet penjualan
 df = pd.read_csv(
-    Path(_file_).with_name("penjualan_kantin.csv"),
+    Path(__file__).with_name("penjualan_kantin.csv"),
     parse_dates=["tanggal"]
 
 )
